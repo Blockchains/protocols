@@ -1,0 +1,25 @@
+{
+    "name": "monaf",
+    "description": "Monad trading desk. The V6 vault places Uniswap v4 MON/USDC maker orders. The factories, desk factory, and exit guard are monaf's own contracts.",
+    "live": true,
+    "categories": [
+        "AI::Trading Agent",
+        "DeFi::Trading Interfaces",
+        "DeFi::DEX"
+    ],
+    "addresses": {
+        "MakerVaultV6": "0x747E7744d86586Cc44286eA842F3b44444266575",
+        "MakerVault": "0x1fEE5da5FEDa2656163a593Af70b84325B8e2958",
+        "ExitGuard": "0x212F303Ed943786268C58d2a18a3869883d067C5",
+        "UnlimitedAgentVaultFactory": "0x41d6667aA35c3634D19068A39481d4c955f6557D",
+        "AgentVaultFactory": "0x52727226aF0efe2bfe3E5c97e46B704613344a92",
+        "AgentVaultFactoryV2": "0x0342d29055d77ba155c50233f550539E3029BA6a",
+        "AgentVaultFactoryV1": "0x8738B74778502ff3623A8319837A819d8dBdEeB7",
+        "DeskFactory": "0x223482EC33Eee63de621B3A3Fa56e1Fc96Cd420B",
+        "ShowcaseFactory": "0x7611405605a9D630f3E7F4703897FcF1Dc17f945"
+    },
+    "links": {
+        "project": "https://monaf.ai/",
+        "github": "https://github.com/Blockchains"
+    }
+}
